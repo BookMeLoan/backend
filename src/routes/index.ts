@@ -1,0 +1,50 @@
+import { Router } from "express";
+
+import faqRoutes from "../admin/faq/faq.routes";
+import roleRoutes from "../admin/role/role.routes";
+import loanRoutes from "../public/loan/loan.route";
+import adminRoutes from "../admin/admin/admin.routes";
+import bannerRoutes from "../admin/banner/banner.routes";
+import userRoutes from "../public/user/user/user.routes";
+import supportRoutes from "../public/support/support.routes";
+import lenderRoutes from "../public/leader/lender/lender.route";
+import loanOfferRoutes from "../public/loanOffer/loanOffer.route";
+import dashboardRoutes from "../admin/dashboard/dashboard.routes";
+import stateCityRoutes from "../public/statecity/statecity.routes";
+import emiMonitorRoutes from "../public/emi Monitor/emiMonitor.routes";
+import FaqCategoryRoutes from "../admin/faqcategory/faqcategory.routes";
+import testimonialRoutes from "../admin/testimonial/testimonial.routes";
+import abusereportRoutes from "../public/abusereport/abusereport.routes";
+import enrollmentRoutes from "../admin/bookingenrollment/bookingenrollment.routes";
+import loanApplicationRoutes from "../public/loanApplication/loanApplication.route";
+import penaltyConfigRoutes from "../public/interest & panelty/penaltyConfig/penalityConfig.routes";
+import interestConfigRoutes from "../public/interest & panelty/interestConfig/intrestConfig.routes";
+import surepassRoutes from "../public/surepass/surepass.routes";
+import watiRoutes from "../public/wati/wati.routes";
+
+const router = Router();
+
+router.use("/faq", faqRoutes);
+router.use("/loan", loanRoutes);
+router.use("/user", userRoutes);
+router.use("/role", roleRoutes);
+router.use("/admin", adminRoutes);
+router.use("/banner", bannerRoutes);
+router.use("/lender", lenderRoutes);
+router.use("/emi", emiMonitorRoutes);
+router.use("/support", supportRoutes);
+router.use("/location", stateCityRoutes);
+router.use("/dashboard", dashboardRoutes);
+router.use("/loan-offer", loanOfferRoutes);
+router.use("/loan-offers", loanOfferRoutes);
+router.use("/enrollment", enrollmentRoutes);
+router.use("/faqcategory", FaqCategoryRoutes);
+router.use("/testimonial", testimonialRoutes);
+router.use("/abusereport", abusereportRoutes);
+router.use("/penalty-config", penaltyConfigRoutes);
+router.use("/interest-config", interestConfigRoutes);
+router.use("/loan-applications", loanApplicationRoutes);
+router.use("/surepass", surepassRoutes);
+router.use("/wati", watiRoutes);
+
+export default router;
